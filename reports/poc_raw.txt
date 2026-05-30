@@ -1,0 +1,14 @@
+Compiling 1 files with Solc 0.8.28
+Solc 0.8.28 finished in 4.99s
+Compiler run successful!
+
+Ran 1 test for test/Finding1_PoC.t.sol:Finding1_PoC
+[PASS] test_allocator_blocks_withdrawals() (gas: 420167)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 10.37ms (2.99ms CPU time)
+
+Ran 2 tests for test/Finding2_PoC.t.sol:Finding2_PoC
+[PASS] test_anyone_can_forceDeallocate_zero_penalty() (gas: 252084)
+[PASS] test_deallocate_requires_authorization() (gas: 125028)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 8.15ms (1.81ms CPU time)
+
+Ran 2 test suites in 24.78ms (18.53ms CPU time): 3 tests passed, 0 failed, 0 skipped (3 total tests)
