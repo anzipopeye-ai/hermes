@@ -1,0 +1,2 @@
+# BUG-BOUNTY
+cantina.xyz
