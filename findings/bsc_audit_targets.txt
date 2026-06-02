@@ -1,0 +1,226 @@
+======================================================================
+BSC RECENTLY DEPLOYED CONTRACTS - AUDIT TARGETS REPORT
+Generated: 2026-05-30 18:22:10 UTC
+Latest BSC Block: 101353324
+======================================================================
+
+======================================================================
+SECTION 1: RECENT TOKEN DEPLOYMENTS (via DexScreener)
+======================================================================
+
+These are tokens recently traded on BSC DEXes with varying activity levels.
+Most are deployed via factory contracts with similar bytecode patterns (3822 bytes).
+Many end in '4444' addresses suggesting vanity address generation.
+
+
+  Blue stocks chip
+    Address:  0xa3d24b8Ed6E8C2a220b2194Ddc99Fb38CA154444
+    Code:     3822 bytes
+    Volume:   $8,872 24h
+    Created:  2026-05-30
+    Features: Ownable, transferOwnership, renounceOwnership, ERC20
+    Audit:    https://bscscan.com/address/0xa3d24b8Ed6E8C2a220b2194Ddc99Fb38CA154444#code
+
+  Binance Cult Stock
+    Address:  0x901082B13D7b0Faa282fAB6A12EF65E778e64444
+    Code:     3822 bytes
+    Volume:   $3,761 24h
+    Created:  2026-05-30
+    Features: Ownable, transferOwnership, renounceOwnership, ERC20
+    Audit:    https://bscscan.com/address/0x901082B13D7b0Faa282fAB6A12EF65E778e64444#code
+
+  Blue stocks chip (2)
+    Address:  0xb0AC11c54fd4859213526b766854707Fe3C44444
+    Code:     3822 bytes
+    Volume:   $2,846 24h
+    Created:  2026-05-30
+    Features: Ownable, transferOwnership, renounceOwnership, ERC20
+    Audit:    https://bscscan.com/address/0xb0AC11c54fd4859213526b766854707Fe3C44444#code
+
+  binance stock chip
+    Address:  0xD3D5638b9C5804698abe527253e4638b2d504444
+    Code:     3822 bytes
+    Volume:   $2,411 24h
+    Created:  2026-05-30
+    Features: Ownable, transferOwnership, renounceOwnership, ERC20
+    Audit:    https://bscscan.com/address/0xD3D5638b9C5804698abe527253e4638b2d504444#code
+
+  BNB SUPER CYCLE
+    Address:  0x6B4917a11BCb3BDCb545D79F211e81aa5835a3Ba
+    Code:     2901 bytes
+    Volume:   $2,173 24h
+    Created:  2025-06-03
+    Features: Ownable, transferOwnership, renounceOwnership, ERC20
+    Audit:    https://bscscan.com/address/0x6B4917a11BCb3BDCb545D79F211e81aa5835a3Ba#code
+
+  Best Stock Center
+    Address:  0x77Bee7639fC18D99f782BcE916008D7B34934444
+    Code:     3822 bytes
+    Volume:   $1,530 24h
+    Created:  2026-05-30
+    Features: Ownable, transferOwnership, renounceOwnership, ERC20
+    Audit:    https://bscscan.com/address/0x77Bee7639fC18D99f782BcE916008D7B34934444#code
+
+  Binance Stock City
+    Address:  0x5563d7C3bC8c437ac330C1a24D7096e5827e4444
+    Code:     3822 bytes
+    Volume:   $1,390 24h
+    Created:  2026-05-30
+    Features: Ownable, transferOwnership, renounceOwnership, ERC20
+    Audit:    https://bscscan.com/address/0x5563d7C3bC8c437ac330C1a24D7096e5827e4444#code
+
+  Binance Super Cycle
+    Address:  0x6331BF8D601f0D7F0d2101772af5137c418c4444
+    Code:     3822 bytes
+    Volume:   $8,844 24h
+    Created:  2025-10-07
+    Features: Ownable, transferOwnership, renounceOwnership, ERC20
+    Audit:    https://bscscan.com/address/0x6331BF8D601f0D7F0d2101772af5137c418c4444#code
+
+======================================================================
+SECTION 2: VERY RECENTLY DEPLOYED (via GeckoTerminal)
+======================================================================
+
+These tokens were deployed within the last hour. Most have very low volume
+suggesting they are brand new launches. Good targets for pre-launch audits.
+
+
+  BSTT (BSTT/WBNB)
+    Address:  0x5f9b380c54f50992460fa9440164605e117e8f03
+    Code:     14981 bytes
+    Features: ERC20, transfer, approve
+    Audit:    https://bscscan.com/address/0x5f9b380c54f50992460fa9440164605e117e8f03#code
+
+  HM (HM/BNB)
+    Address:  0xa03d4f8377a629b965c1c28a96b4dd0832f74444
+    Code:     3822 bytes
+    Features: Ownable, transferOwnership, renounceOwnership, ERC20, transfer, approve
+    Audit:    https://bscscan.com/address/0xa03d4f8377a629b965c1c28a96b4dd0832f74444#code
+
+  人生百年 (人生百年/BNB)
+    Address:  0x0fcbef3fb34f3111befd2453fd63d9b6c812ffff
+    Code:     10456 bytes
+    Features: Ownable, transferOwnership, renounceOwnership, ERC20, transfer, approve
+    Audit:    https://bscscan.com/address/0x0fcbef3fb34f3111befd2453fd63d9b6c812ffff#code
+
+  安交所 (安交所/WBNB)
+    Address:  0x37693c4b1a54f6b0f8265fcf2d9eda47924d7896
+    Code:     14981 bytes
+    Features: ERC20, transfer, approve
+    Audit:    https://bscscan.com/address/0x37693c4b1a54f6b0f8265fcf2d9eda47924d7896#code
+
+  房子 (房子/BNB)
+    Address:  0xe1f24c5f57abb43764c015723c0b7c4e34b74444
+    Code:     3822 bytes
+    Features: Ownable, transferOwnership, renounceOwnership, ERC20, transfer, approve
+    Audit:    https://bscscan.com/address/0xe1f24c5f57abb43764c015723c0b7c4e34b74444#code
+
+  Bnondo (Bnondo/BNB)
+    Address:  0xbe4586cee3359df5bb626a632304dbb1bff34444
+    Code:     3822 bytes
+    Features: Ownable, transferOwnership, renounceOwnership, ERC20, transfer, approve
+    Audit:    https://bscscan.com/address/0xbe4586cee3359df5bb626a632304dbb1bff34444#code
+
+  CHON (CHON/WBNB)
+    Address:  0x97dd8ae9b12231eee7bd5addfbeae29810a7a3a0
+    Code:     14981 bytes
+    Features: ERC20, transfer, approve
+    Audit:    https://bscscan.com/address/0x97dd8ae9b12231eee7bd5addfbeae29810a7a3a0#code
+
+  AAOI (AAOI/WBNB)
+    Address:  0xee09a1632f4209f8a5d79454ecead80e853cb35e
+    Code:     14981 bytes
+    Features: ERC20, transfer, approve
+    Audit:    https://bscscan.com/address/0xee09a1632f4209f8a5d79454ecead80e853cb35e#code
+
+  ASUS (ASUS/BNB)
+    Address:  0xdf2b1b2ecf6063caddb23d53aa0e33a1ff594444
+    Code:     3822 bytes
+    Features: Ownable, transferOwnership, renounceOwnership, ERC20, transfer, approve
+    Audit:    https://bscscan.com/address/0xdf2b1b2ecf6063caddb23d53aa0e33a1ff594444#code
+
+  binondo (binondo/BNB)
+    Address:  0xfd8d752f7af9e3550ad3478ff7a51c572b0f4444
+    Code:     3822 bytes
+    Features: Ownable, transferOwnership, renounceOwnership, ERC20, transfer, approve
+    Audit:    https://bscscan.com/address/0xfd8d752f7af9e3550ad3478ff7a51c572b0f4444#code
+
+======================================================================
+SECTION 3: RPC-DISCOVERED CONTRACT CREATION
+======================================================================
+
+Contract found via direct BSC RPC block scanning of 200 recent blocks.
+
+
+  Address:  0x4ed70b8981e4d5478c66a2f59c12ec9a55c96e21
+  Creator:  0x58eecd6f7dbf4e78759a16574b1027a72508f69f
+  TX Hash:  0x0aaad4d200746b2e6f66022b7958fd4c21ec9692f98e005dece77810882be1d9
+  Code:     2207 bytes
+  Features: ERC20 (transfer, approve, balanceOf, name, symbol, decimals)
+  Audit:    https://bscscan.com/address/0x4ed70b8981e4d5478c66a2f59c12ec9a55c96e21#code
+
+
+======================================================================
+SECTION 4: NOTABLE BSC DEFI CONTRACTS (reference)
+======================================================================
+
+These are established BSC contracts included for reference/comparison.
+
+  PancakeSwap Router V2
+    Address: 0x10ED43C718714eb63d5aA57B78B54704E256024E
+    Size:    21,936 bytes
+    Audit:   https://bscscan.com/address/0x10ED43C718714eb63d5aA57B78B54704E256024E#code
+  PancakeSwap Factory V2
+    Address: 0xcA143Ce32Fe78f1f7019d7d551a6402fC5350c73
+    Size:    19,084 bytes
+    Audit:   https://bscscan.com/address/0xcA143Ce32Fe78f1f7019d7d551a6402fC5350c73#code
+  CAKE Token
+    Address: 0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82
+    Size:    7,285 bytes
+    Audit:   https://bscscan.com/address/0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82#code
+  USDT (BSC)
+    Address: 0x55d398326f99059fF775485246999027B3197955
+    Size:    4,413 bytes
+    Audit:   https://bscscan.com/address/0x55d398326f99059fF775485246999027B3197955#code
+  USDC (BSC)
+    Address: 0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d
+    Size:    1,596 bytes
+    Audit:   https://bscscan.com/address/0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d#code
+  ETH (BSC)
+    Address: 0x2170Ed0880ac9A755fd29B2688956BD959F933F8
+    Size:    4,413 bytes
+    Audit:   https://bscscan.com/address/0x2170Ed0880ac9A755fd29B2688956BD959F933F8#code
+
+======================================================================
+SECTION 5: KEY OBSERVATIONS & RECOMMENDATIONS
+======================================================================
+
+OBSERVATIONS:
+1. Many recent BSC tokens use a common factory pattern with identical
+   bytecode (3822 bytes), suggesting automated deployment tools.
+2. Several tokens use vanity addresses ending in '4444', which may
+   indicate coordinated launches or scam operations.
+3. Most new tokens have low trading volume ($100-$9000 24h), making
+   them potentially vulnerable to rug pulls or manipulation.
+4. The 3822-byte contracts include Ownable, renounceOwnership, and
+   transferOwnership - these admin functions are audit-critical.
+
+AUDIT RECOMMENDATIONS:
+1. Focus on the 3822-byte factory tokens for common vulnerability patterns:
+   - Centralization risks (owner can mint, pause, blacklist)
+   - Hidden mint functions
+   - Anti-whitelist/anti-blacklist mechanisms
+   - Fee manipulation by owner
+   
+2. The 10,456-byte "人生百年" contract is larger and likely has
+   additional features worth auditing (anti-whale, trading limits, etc.)
+
+3. The BSTT (14,981 bytes) and CHON (14,981 bytes) contracts are the
+   largest and most complex - likely UniswapV2 fork DEXes or complex
+   tokens with built-in AMM logic.
+
+4. High-value transactions (10-63 BNB) between EOAs may indicate
+   whale accumulation before token launches.
+
+5. The contract at 0x4ed7...96e21 (2207 bytes) deployed via direct
+   creation tx is a custom ERC20 worth examining.

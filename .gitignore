@@ -1,0 +1,29 @@
+# Secrets
+.env
+.bscscan_key
+
+# DeFiLlama dumps (too large, 25MB — fetch fresh when needed)
+recon/defillama/
+
+# Hydra session (contains crack state)
+tools/web/hydra.restore
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Kairo (separate repo)
+kairo/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Build
+cache/
+out/
+artifacts/
